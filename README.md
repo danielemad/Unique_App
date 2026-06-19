@@ -91,7 +91,7 @@ Replace the image paths below with your actual screenshots.
 
 Watch the full application walkthrough here:
 
-[▶ Watch Demo Video](assets/videos/app_walkthrough.mp4)
+<video src="assets/videos/app_walkthrough.mp4" controls width="700"></video>
 
 ---
 
