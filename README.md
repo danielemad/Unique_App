@@ -91,8 +91,7 @@ Replace the image paths below with your actual screenshots.
 
 Watch the full application walkthrough here:
 
-<video src="assets/videos/app_walkthrough.mp4" controls width="700"></video>
-
+[▶ Watch Demo Video](https://drive.google.com/file/d/1PGo-zsllz_SSLkF1C28Cv1BuJUL8luoi/view?usp=sharing)
 ---
 
 ## 🚀 Getting Started
